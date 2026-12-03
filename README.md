@@ -1,1 +1,0 @@
-# UTS_2620024_RidaChullatulizza
